@@ -8,7 +8,7 @@ Built with the [Presage SmartSpectra SDK](https://smartspectra.presagetech.com/d
 
 > Serein is for relaxation only. It is not a medical device and does not diagnose or treat anything.
 
-**Demo video:** _add your link here_
+**Demo video:** _https://youtu.be/5sMxxmstdlY_
 
 ## ✨ The experience
 
