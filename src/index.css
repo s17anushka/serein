@@ -1,0 +1,23 @@
+body { background: #050a1c; color: #f4ecd8; font-family: Inter, system-ui, sans-serif; }
+button { font: inherit; padding: 11px 24px; border: 0; border-radius: 999px; background: #ffbe6b; color: #2b1a0c; cursor: pointer; }
+button.quiet { background: rgba(255,255,255,0.12); color: #f4ecd8; }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.stage { position: fixed; inset: 0; }
+.scene { width: 100%; height: 100%; object-fit: cover; display: block; }
+.story { position: absolute; top: 28px; left: 50%; transform: translateX(-50%); width: min(640px, 90vw); text-align: center; font: italic 1.45rem/1.5 'Cormorant Garamond', serif; text-shadow: 0 2px 8px #000; }
+.hud { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.preview { width: 160px; height: 120px; object-fit: cover; border-radius: 12px; transform: scaleX(-1); opacity: 0.85; }
+.readings { flex: 1; max-width: 460px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; padding: 14px 20px; border-radius: 18px; background: rgba(5,10,28,0.72); }
+.readings b { font-size: 1.4rem; color: #ffd391; }
+.readings small { width: 100%; text-align: center; opacity: 0.75; }
+.readings small.error { color: #ff9b9b; opacity: 1; }
+.bar { width: 100%; height: 4px; border-radius: 4px; background: rgba(255,255,255,0.15); overflow: hidden; }
+.bar div { height: 100%; background: #ffbe6b; transition: width 1s linear; }
+.actions { width: 160px; display: flex; flex-direction: column; gap: 8px; }
+.panel { position: fixed; inset: 0; overflow: auto; display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 16px; padding: 24px; text-align: center; background: radial-gradient(circle at 50% 30%, #1c2b52, #050a1c 70%); }
+.panel h1 { font: 300 4.5rem 'Cormorant Garamond', serif; }
+.lead { font: italic 1.5rem 'Cormorant Garamond', serif; }
+.consent { max-width: 520px; display: grid; gap: 8px; font-size: 0.9rem; line-height: 1.6; opacity: 0.8; }
+.sky { width: min(900px, 92vw); height: auto; border-radius: 16px; }
+.note { font-size: 0.85rem; opacity: 0.7; }
+.row { display: flex; gap: 12px; }
